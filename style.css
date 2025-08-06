@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Almarai', sans-serif;
+  background: url('https://images.squarespace-cdn.com/content/v1/638195f5bfb9485af6c6c1b0/1672096988306-6PYTYONQZA4WDS730PI2/image-asset.jpeg?format=2500w') no-repeat center center fixed;
+  background-size: cover;
+  direction: rtl;
+  color: white;
+}
+
+.overlay {
+  background: linear-gradient(to bottom right, rgba(0, 60, 100, 0.7), rgba(0, 120, 180, 0.6));
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 0 30px rgba(0,0,0,0.4);
+  padding: 30px 20px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  font-size: 26px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.region-name {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.current-date {
+  font-size: 16px;
+  color: #d0f0ff;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.times {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  text-align: right;
+}
+
+.times p {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 12px 15px;
+  border-radius: 12px;
+  font-size: 18px;
+  color: #ffffff;
+  border-right: 4px solid #90e0ef;
+  transition: all 0.3s ease;
+}
+
+.times p:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.02);
+}
+
+.signature {
+  text-align: center;
+  padding: 30px 10px 20px;
+  font-size: 14px;
+  background: transparent;
+  color: #d0f0ff;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 40px;
+  font-family: 'Cairo', sans-serif;
+}
+
+.signature strong {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.contact-links {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.contact-links a {
+  color: #90e0ef;
+  text-decoration: none;
+  margin: 0 6px;
+  transition: 0.3s;
+}
+
+.contact-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.contact-links span {
+  color: #ffffff50;
+}
+
+
+/* Responsive */
+@media (min-width: 500px) {
+  .times {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  .times p {
+    font-size: 20px;
+  }
+}
+
+
